@@ -2,28 +2,28 @@
 
 ## Components 
 To build EP-Sleepy, you need to following components: 
-*     1x ESP32 WiFi en Bluetooth Board - CP2102
-*     1x Mini MP3 Module YX5300 met Audio Jack
-*     1x SN 74HC595N shift register
-*     (number of pins)x IC headers for shift register
-*     (number of pins)x Headers for your ESP 
-*     (number of pins)x Headers for your YX5300
-*     6x Tactile Pushbutton Switch 4 Pin - with [colour] LED lights
-*     6x 120 ohm resistor (LED)
-*     6x 10k ohm resistor (buttons pull down)
-*     1x perfboard of desired size (I used 9x9cm)
-*     #x wires - preferably coated wire 
+* 1x ESP32 WiFi en Bluetooth Board - CP2102
+* 1x Mini MP3 Module YX5300 met Audio Jack
+* 1x SN 74HC595N shift register
+* (number of pins)x IC headers for shift register
+* (number of pins)x Headers for your ESP 
+* (number of pins)x Headers for your YX5300
+* 6x Tactile Pushbutton Switch 4 Pin - with [colour] LED lights
+* 6x 120 ohm resistor (LED)
+* 6x 10k ohm resistor (buttons pull down)
+* 1x perfboard of desired size (I used 9x9cm)
+* #x wires - preferably coated wire 
     
 Recommended tools 
-*     wire cutter / stripping pliers
-*     scissors 
-*     ruler / caliper
-*     multimeter 
-*     waterproof markers / paint markers     
-*     soldering equipment
-*     de-soldering pen / wick
-*     solder 
-*     please, make sure you have good ventilation, your lungs will be grateful 
+* wire cutter / stripping pliers
+* scissors 
+* ruler / caliper
+* multimeter 
+* waterproof markers / paint markers     
+* soldering equipment
+* de-soldering pen / wick
+* solder 
+* please, make sure you have good ventilation, your lungs will be grateful 
 
 ### The schematics for the system are as follows: 
 ![InkedEPsleepy shiftregister without sd 3_schem_LI](https://user-images.githubusercontent.com/46523801/170566201-0f17a5f5-0197-473c-a54c-f2161754261b.jpg)
