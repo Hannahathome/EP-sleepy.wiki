@@ -14,7 +14,7 @@ To build EP-Sleepy, you need to following components:
 * 1x perfboard of desired size (I used 9x9cm)
 * #x wires - preferably coated wire 
     
-Recommended tools 
+## Recommended tools 
 * wire cutter / stripping pliers
 * scissors 
 * ruler / caliper
