@@ -5,7 +5,6 @@ EP-Sleepy is essentially a questionnaire machine with buttons that light up. Usi
 This wiki was made for anyone who wants to replicate this system. In this wiki, you can find the guides for: 
 - Creating the hardware
 - Installing the software
-- Testing the separate components 
 
 <br>
 Have fun and good luck! Please note that this wiki and the code of EP-Sleepy are currently still under construction, so do not stress if things change and move around. 
