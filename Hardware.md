@@ -25,6 +25,7 @@ To build EP-Sleepy, you need to following components:
 
 ### The schematics for the system are as follows: 
 ![schematic github 2](https://user-images.githubusercontent.com/46523801/170582991-bc38631c-afc7-4921-8719-ecada5e0f3f2.jpg)
+(ignore dotted lines) 
 
 <br>
 
