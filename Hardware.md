@@ -41,6 +41,8 @@ The planning can be done in a similar method as shown in the image below. Simply
 For your own ease, you can mark the pins and headers they are to be placed in on your components using a (paint) marker. Another tip, note down to which pins of your shift register (the Q0-QH) you connect your lights. This will make it easier later on to change in the code to ensure button 1 on your board is also button 1 in your code. 
 
 ![IMG_20220518_124013224_HDR](https://user-images.githubusercontent.com/46523801/170571020-4f1992d0-2e5f-4674-b1a4-02f21a30dfac.jpg)
+![IMG_20220505_110933781_HDR](https://user-images.githubusercontent.com/46523801/170574325-35a0c055-60ec-457a-b994-4248ccf3c1de.jpg)
+![IMG_20220505_110915150_HDR](https://user-images.githubusercontent.com/46523801/170574331-3c98e39b-6dee-43bd-9b92-8e19241fdc98.jpg)
 
 
 ## Soldering 
