@@ -6,6 +6,8 @@ This wiki was made for anyone who wants to replicate this system. In this wiki, 
 - Creating the hardware
 - Installing the software
 
+Next to this, you can see what the system was set up to do, to better understand the steps taken in the code. 
+
 <br>
 Have fun and good luck! Please note that this wiki and the code of EP-Sleepy are currently still under construction, so do not stress if things change and move around. 
 
