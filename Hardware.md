@@ -1,5 +1,3 @@
-# Hardware
-
 ## Components 
 To build EP-Sleepy, you need to following components: 
 * 1x ESP32 WiFi en Bluetooth Board - CP2102
