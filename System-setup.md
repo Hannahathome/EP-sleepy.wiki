@@ -1,4 +1,4 @@
-## The system was created to do as follows: 
+## One run of the system
 
 **Addition: if Startbutton = pressed during startup --> set day tracker to 0 **
 
