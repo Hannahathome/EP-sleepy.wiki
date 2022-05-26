@@ -24,7 +24,7 @@ To build EP-Sleepy, you need to following components:
 * please, make sure you have good ventilation, your lungs will be grateful 
 
 ### The schematics for the system are as follows: 
-![InkedEPsleepy shiftregister without sd 3_schem_LI](https://user-images.githubusercontent.com/46523801/170566201-0f17a5f5-0197-473c-a54c-f2161754261b.jpg)
+![schematic](https://user-images.githubusercontent.com/46523801/170582064-21b5d4eb-b14f-45b9-8c42-8b21c7e84882.jpg)
 
 
 <br>
