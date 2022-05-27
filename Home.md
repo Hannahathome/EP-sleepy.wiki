@@ -15,3 +15,9 @@ If you have any comments, questions or remarks, feel free to send a message!
 
 Best, 
 Hannah  
+
+
+Here some photos of what I made 
+![github foto 2](https://user-images.githubusercontent.com/46523801/170713058-8666ee45-7550-4611-a13d-6327c730ec89.jpg)
+![gtihub foto](https://user-images.githubusercontent.com/46523801/170713047-24d9db43-62cd-4ed6-8492-9aa55010fe4a.jpg)
+
