@@ -9,8 +9,9 @@ For the MP3 player, there is a good explanation of the commandos and how they wo
 
 ### ESP32 devboard
 If this is your first or one of your first projects using an ESP32 dev board, you might want to take a look at any of the following pages/videos: 
-General introduction on [this page by randomnerdtutorials](https://randomnerdtutorials.com/getting-started-with-esp32/)
-Pinout explanation and uses in this [video by Andreas Spiess](https://www.youtube.com/watch?v=LY-1DHTxRAk&t=34s)
+General introduction on [this page by randomnerdtutorials](https://randomnerdtutorials.com/getting-started-with-esp32/).
+
+Pinout explanation and uses in this [video by Andreas Spiess](https://www.youtube.com/watch?v=LY-1DHTxRAk&t=34s).
 
 Printing out a picture of the pinout of your specific board. 
 
