@@ -13,7 +13,7 @@ General introduction on [this page by randomnerdtutorials](https://randomnerdtut
 
 Pinout explanation and uses in this [video by Andreas Spiess](https://www.youtube.com/watch?v=LY-1DHTxRAk&t=34s).
 
-Printing out a picture of the pinout of your specific board. 
+Printing out a picture of the pinout of your specific board can also really help! 
 
 
 
