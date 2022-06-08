@@ -18,7 +18,10 @@ Hannah
 
 
 Here some photos of what I made 
+Version 1 
 ![github foto 2](https://user-images.githubusercontent.com/46523801/170713058-8666ee45-7550-4611-a13d-6327c730ec89.jpg)
-![gtihub foto](https://user-images.githubusercontent.com/46523801/170713047-24d9db43-62cd-4ed6-8492-9aa55010fe4a.jpg)
+
+
+Version 2 
 ![IMG_20220608_095306053_HDR](https://user-images.githubusercontent.com/46523801/172589253-e4dd3f6e-3b4e-4725-8ac0-dcab5ae3b440.jpg)
 
